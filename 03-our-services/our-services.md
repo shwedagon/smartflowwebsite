@@ -73,7 +73,7 @@ A major land trade corridor connecting Thailand's Tak Province with Myawaddy in 
 
 **Ranong – Kawthaung – Yangon**
 
-A regional sea transportation route connecting southern Thailand with Myanmar through Kawthaung and Yangon.
+A regional sea transportation route connecting southern Thailand with Myanmar through Ranong port and  Kawthaung port.
 
 Container and general cargo vessels provide an alternative to land transportation, offering additional flexibility for cross-border cargo movements.
 
