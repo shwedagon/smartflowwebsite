@@ -34,26 +34,53 @@ From international freight forwarding and cross-border transportation to customs
 
 ---
 
-## 1. Freight Forwarding
+## 1. Containerized Cargo Freight Forwarding
 
 ### Connecting Your Business to Global Markets
 
-International shipping involves complex transportation arrangements, documentation, customs procedures, and coordination among multiple parties. SmartFlow simplifies these processes through tailored freight forwarding solutions designed around your cargo, schedule, and budget.
+Container shipping involves complex transportation arrangements, documentation, customs procedures, and coordination among multiple parties. SmartFlow simplifies these processes through tailored freight forwarding solutions designed around your cargo, schedule, and budget.
+SmartFlow's strenth lies in it's founder's 20 yeards hands-on and leadship experience in the Myanmar's top container shipping company, accumulated abundant knowledge, insight in container shipping route design and internal operation details and at the same time built up extensive network in Myanmar's cotnainer shipping market. 
 
-Whether by ocean, air, or land, we coordinate the movement of your cargo from origin to destination.
+### What Makes Us Different
+- In-Depth Market Understanding – Our founder's decades of hands-on experience in the container shipping industry have given us a comprehensive understanding of Myanmar's shipping market, enabling us to develop more effective and tailored logistics solutions.
 
-### Our Freight Forwarding Services
+- Comprehensive Industry Knowledge – We understand the operating strengths of different shipping lines, container equipment availability, inland transportation capacity, market dynamics, seasonal fluctuations, and commodity-specific requirements. This allows us to make informed carrier selections and optimize shipping arrangements for each shipment.
 
-- **Ocean Freight** – Full Container Load (FCL), Less than Container Load (LCL), and specialized cargo transportation.
-- **Land Freight** – Domestic and international road and rail transportation.
-- **Customs Coordination** – Import and export customs clearance and related documentation.
-- **Shipment Coordination** – Shipment status updates and transportation coordination throughout the logistics process.
-- **Project Cargo** – Transportation planning and handling for oversized, heavy, and complex cargo.
+- Strong Shipping Line Relationships – Our first-hand knowledge of shipping line operations enables us to communicate effectively with carriers, anticipate potential challenges, resolve operational issues, and minimize unexpected disruptions.
 
+- Better Decisions, Better Results – By combining market insight, industry relationships, and practical operational experience, we help clients secure suitable shipping solutions with greater efficiency, reliability, and cost control.
 
 ---
+## 2. General Cargo Ship Chartering, Bulk & Breakbulk Shipping
 
-## 2. Border Trade Logistics
+### Specialized Shipping Solutions. Expert Execution.
+
+SmartFlow maintains an established network of general cargo shipowners operating on Myanmar routes and across Southeast Asia. With extensive industry connections and chartering expertise, we arrange both full-vessel charters and partial cargo space to meet diverse shipping requirements.
+
+### Our Expertise
+
+#### Vessel Chartering & Space Arrangement
+
+We coordinate directly with shipowners to secure suitable vessels and cargo space, offering flexible chartering arrangements for a wide range of general cargo, bulk, and breakbulk shipments.
+
+#### Bulk & Breakbulk Cargo Handling
+
+Different cargo types require different handling methods, stowage arrangements, lashing, and dunnage specifications. Our understanding of cargo characteristics and Myanmar's common breakbulk commodities enables us to develop appropriate handling and securing arrangements to support safe transportation.
+
+#### Terminal Operation Coordination
+
+We understand terminal handling practices in both Myanmar and China, and coordinate closely with terminal operators, stevedores, and other parties to ensure cargo receiving, handling, and loading operations are carried out safely and efficiently.
+
+#### Chartering Negotiation & Fixture Terms
+
+Our industry connections and chartering experience enable us to negotiate competitive freight rates and favorable fixture terms with shipowners. We pay close attention to the commercial and operational terms of each fixture to safeguard our clients' interests throughout the shipping arrangement.
+
+#### Our Commitment
+
+From vessel selection and chartering negotiations to cargo handling and terminal coordination, SmartFlow delivers practical, carefully coordinated shipping solutions for bulk and breakbulk cargo movements across Myanmar and Southeast Asia.
+
+
+## 3. Border Trade Logistics
 
 ### Connecting Myanmar with Neibour Markets
 
@@ -87,7 +114,7 @@ Container and general cargo vessels provide an alternative to land transportatio
 
 ---
 
-## 3. Project Cargo Handling
+## 4. Project Cargo Handling
 
 ### Managing Complex Cargo Movements with Confidence
 
@@ -105,23 +132,6 @@ SmartFlow provides customized logistics solutions for oversized, heavy, and non-
 - Inland transportation and final delivery coordination.
 
 From initial planning to final delivery, we focus on practical execution, cost control, and effective coordination.
-
----
-
-## 4. Shipping Container Leasing & Sales
-
-### Flexible Container Solutions for Your Business
-
-SmartFlow provides shipping container leasing and sales solutions to support the operational and transportation requirements of our customers.
-
-Whether you need containers for cargo transportation, temporary storage, or other business applications, we assist in identifying suitable container options.
-
-### Our Solutions
-
-- Shipping container leasing.
-- New and used container sales.
-- Container type and availability coordination.
-- Container sourcing and delivery arrangements.
 
 ---
 
