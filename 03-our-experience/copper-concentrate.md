@@ -1,76 +1,82 @@
 ---
-title: "Our Experience"
-slug: "our_experience"
-description: "China-Myanmar freight forwarding, logistic successful cases."
-meta_title: "Ore, Logistic, Supply Chain Services | SmartFlow"
-meta_description: "SmartFlow provides customized FCL and LCL ocean freight solutions."
-keywords:
-  - Ocean Freight
-  - Sea Freight Myanmar
-  - China Myanmar Shipping
-  - Myanmar Logistics
-  - China-Myanmar freight forwarding
-  - Myanmar-China Logistics
-  - Myanmar-China Supply Chain
-  - Freight Forwarding
-language: "en"
----
-
-
----
 title: "Copper Concentrate Export Logistics"
 slug: "copper-concentrate-export-myanmar"
+description: "A copper concentrate export project involving inland transportation, road-rail coordination and export customs clearance in Myanmar."
 category: "Mining & Mineral Logistics"
 status: "completed"
 featured: true
+language: "en"
+
 origin:
   country: "Myanmar"
   location: "Near Mandalay"
 destination:
   country: "China"
-cargo_type: "Copper Concentrate"
-cargo_volume: "300 MT"
-container_volume: "12 x 20GP"
+
+cargo:
+  type: "Copper Concentrate"
+  volume: "300 MT"
+  containers: "12 x 20GP"
+
 services:
   - Inland Transportation
   - Road and Rail Freight Coordination
+  - Container Loading
   - Export Customs Clearance
   - Port Inspection Coordination
   - Export Documentation
-  - Destination Customs Documentation
-language: "en"
-meta_title: "Copper Concentrate Export Logistics | Myanmar | SmartFlow"
-meta_description: "SmartFlow coordinated the inland transportation, export customs clearance and shipment of 300 MT of copper concentrate from Myanmar."
+
+meta_title: "Copper Concentrate Export Logistics in Myanmar | SmartFlow"
+meta_description: "Explore how SmartFlow coordinated the inland transportation, road-rail logistics, export customs clearance and shipment of 300 MT of copper concentrate from Myanmar."
+keywords:
+  - Copper Concentrate Export
+  - Myanmar Mineral Logistics
+  - Myanmar Export Customs Clearance
+  - Mining Logistics
+  - Myanmar China Logistics
 ---
 
 ## Project Overview
 
-SmartFlow organized the export logistics of 300 MT of copper concentrate from a mine near Mandalay to Yangon Port, covering inland transportation, container loading, customs inspection and export documentation.
+SmartFlow coordinated the export logistics of 300 MT of copper concentrate from a mining area near Mandalay to Yangon Port, covering inland transportation, container loading, export customs clearance, port inspection and shipping documentation.
 
-## Our Solution
+## Our Logistics Solution
 
-- **Inland Transportation:** Arranged trucking and combined road-rail transportation options from the mine to Yangon.
-- **Export Handling:** Coordinated container loading, export customs declaration and port inspection.
-- **Shipment Coordination:** Matched vessel booking schedules with the staggered cargo arrivals in Yangon to minimize unnecessary storage and trucking costs.
-- **Documentation:** Prepared a complete set of export and destination customs clearance documents.
+- **Inland Transportation:** Arranged trucking and coordinated road-rail transportation options from the mining area to Yangon.
+- **Cargo & Container Handling:** Coordinated the loading of 12 x 20GP containers and the delivery of cargo to Yangon Port.
+- **Export Customs & Inspection:** Managed export customs procedures and coordinated port inspection and clearance.
+- **Vessel & Schedule Coordination:** Matched vessel booking schedules with staggered cargo arrivals to reduce unnecessary storage and additional transportation costs.
+- **Documentation:** Prepared and coordinated the required export and destination customs documentation.
 
-## Our Expertise
+## Key Operational Challenges
 
-SmartFlow focused on several critical operational aspects:
+**1. Inland Transportation**
+Moving ore within the country requires specific permits and documents from multiple government bodies, alongside passing physical security checkpoints 
+Evaluated and coordinated combined road and rail transportation to optimize the inland logistics cost.
 
-- **Cost Optimization:** Utilized combined road and rail transportation to significantly reduce inland logistics costs.
-- **Schedule Coordination:** Aligned vessel bookings with cargo delivery schedules to avoid unnecessary storage and additional trucking expenses in Yangon.
-- **Customs Inspection:** Maintained close communication with customs inspection officers and followed up on the export clearance release to minimize delays and additional costs.
-- **Destination Documentation:** Prepared the required documentation to facilitate customs clearance at the destination.
+**2. Vessel Schedule Coordination**
+
+Aligned cargo delivery schedules with vessel departure time, to minimize waiting time, storage expenses and additional trucking costs at Yangon.
+
+**3. Export Customs & Port Inspection**
+
+Maintained communication with relevant customs and inspection authorities. Neogitate with customs officers of different teams to faciliate the inspection to drop off the containers asap.
 
 ## Key Documentation Requirements
 
-**Inland Transportation Documents**
+The project required coordination of several important documents, including:
+
+**Inland Transportation**
 - Certificate of Mineral Origin.
 - Mineral Transportation Permit and Vehicle List.
 - Transportation Authorization Letter issued by the cargo owner.
 
-**Export Customs Documents**
+**Export Customs & Port Inspection**
 - Export License.
-- Sample and accompanying introduction letter from the Ministry of Mining and Environmental authorities to Customs. These must reach Customs before the port inspection.
+- Mineral sample and accompanying introduction letter from the relevant Ministry of Mining and environmental authorities, for submission to Customs before port inspection.
 
+*Documentation requirements are subject to the applicable regulations and the specific cargo and export arrangements.*
+
+## Project Value
+
+Through coordinated inland transportation, vessel scheduling and export customs handling, SmartFlow provided an integrated logistics solution for this mineral export project, helping control transportation costs and reduce operational delays.

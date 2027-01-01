@@ -21,15 +21,15 @@ meta_description: "SmartFlow provides end-to-end frozen seafood logistics from M
 
 ## Project Overview
 
-SmartFlow provides door-to-door logistics solutions for frozen seafood shipments from Myanmar to China, coordinating the entire process from origin to final destination.
+SmartFlow provides door-to-door logistics solutions for frozen seafood shipments from Myanmar to China, coordinating the entire process from origin to final destination, hassle free.
 
 ## Our Solution
 
-- **Export & Import Handling:** Coordinating export and import procedures on behalf of the client.
-- **Transportation:** Arranging suitable trucking and ocean freight solutions.
+- **Export & Import Handling:** Coordinating export and import procedures on behalf of the client. We use third party companies server as the  shipper and consignee at both end.Customers need not remit the export proceeds back into Myanmar.
+- **Transportation:** Arranging suitable trucking and ocean freight solutions.Secure the right routing with backup-2nd-leg-vessel available to ensure the shipment arrival at destination before the gvien deadline.
+- **Food Label** Design and prepare food Label for frozen fish exported from Myanmar into China, in Accordance with Article 30 of Order No. 249 of the General Administration of Customs of the People's Republic of China (GACC), the Administrative Measures on Food Safety of Import and Export.
 - **Customs Clearance:** Managing customs clearance at both ends and coordinating applicable duties and taxes.
 
-With the necessary cargo information and packing list, our team coordinates the shipment throughout the logistics process.
 
 ## Our Expertise
 
@@ -40,7 +40,8 @@ We pay particular attention to:
 - Accurate fish species identification and product descriptions.
 - Import labeling and documentation compliance in China.
 - Appropriate transportation arrangements for frozen cargo.
+- Timely and accurate preparation of documents, such as Form E, health certificate,for smooth customs clerance at destination.
 
 ## Project Value
-
-By integrating transportation, customs clearance and cross-border coordination, SmartFlow provides clients with a streamlined logistics solution, helping reduce operational complexity and minimize the risk of customs delays.
+With the necessary cargo information and packing list, our team gets everything done for you.
+By integrating transportation, customs clearance and cross-border coordination, SmartFlow provides clients with a streamlined logistics solution, helping reduce operational complexity and minimize the risk of customs delays, and save the expenses at the most.
